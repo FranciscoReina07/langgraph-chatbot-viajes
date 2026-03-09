@@ -49,16 +49,16 @@ Agente conversacional inteligente para la agencia de viajes **EuroViajes Atlas**
 
 ## Tecnologías
 
-| Componente | Tecnología |
-|---|---|
+| Componente              | Tecnología                                             |
+| ----------------------- | ------------------------------------------------------ |
 | Orquestación del agente | [LangGraph](https://github.com/langchain-ai/langgraph) |
-| LLM | OpenAI GPT-4o-mini |
-| Embeddings | OpenAI `text-embedding-3-small` |
-| Vector Store | FAISS (CPU) |
-| Carga de documentos | PyPDFLoader + RecursiveCharacterTextSplitter |
-| Framework LLM | [LangChain](https://github.com/langchain-ai/langchain) |
-| Memoria conversacional | LangGraph MemorySaver |
-| Entorno | Python 3.11+ |
+| LLM                     | OpenAI GPT-4o-mini                                     |
+| Embeddings              | OpenAI `text-embedding-3-small`                        |
+| Vector Store            | FAISS (CPU)                                            |
+| Carga de documentos     | PyPDFLoader + RecursiveCharacterTextSplitter           |
+| Framework LLM           | [LangChain](https://github.com/langchain-ai/langchain) |
+| Memoria conversacional  | LangGraph MemorySaver                                  |
+| Entorno                 | Python 3.11+                                           |
 
 ---
 
@@ -163,10 +163,10 @@ Abre `http://localhost:2024` para interactuar con el agente a través de la inte
 
 ## Herramientas del agente
 
-| Herramienta | Descripción | Cuándo se activa |
-|---|---|---|
+| Herramienta               | Descripción                                        | Cuándo se activa                                    |
+| ------------------------- | -------------------------------------------------- | --------------------------------------------------- |
 | `consultar_manual_viajes` | Búsqueda semántica (top-3 chunks) en el manual PDF | Preguntas sobre destinos, políticas, clima, hoteles |
-| `generar_presupuesto` | Cotización con opciones Estándar y Premium | Cuando el usuario pide precios o presupuestos |
+| `generar_presupuesto`     | Cotización con opciones Estándar y Premium         | Cuando el usuario pide precios o presupuestos       |
 
 ---
 
@@ -202,19 +202,3 @@ El archivo `langgraph.json` define el grafo del agente para uso con LangGraph CL
   "env": ".env"
 }
 ```
-
----
-
-## Contribuir
-
-1. Haz un fork del repositorio
-2. Crea una rama para tu feature (`git checkout -b feature/nueva-funcionalidad`)
-3. Realiza tus cambios y haz commit (`git commit -m "Agrega nueva funcionalidad"`)
-4. Sube tu rama (`git push origin feature/nueva-funcionalidad`)
-5. Abre un Pull Request
-
----
-
-## Licencia
-
-Este proyecto es de uso educativo y demostrativo. Siéntete libre de usarlo y adaptarlo a tus necesidades.
